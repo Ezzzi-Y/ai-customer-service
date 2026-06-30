@@ -1,0 +1,56 @@
+:root {
+  --bg: #f7f8fa;
+  --surface: #ffffff;
+  --text: #20242b;
+  --heading: #111827;
+  --muted: #667085;
+  --label: #344054;
+  --border: #d8dde6;
+  --input: #ffffff;
+  --accent: #2f6fed;
+  --focus: rgba(47, 111, 237, 0.16);
+  --button: #1f2937;
+  --button-hover: #111827;
+  --button-border: #111827;
+  --button-text: #ffffff;
+  --code: #101828;
+  --code-text: #dbe4f0;
+  --sans: Inter, ui-sans-serif, system-ui, 'Segoe UI', Roboto, sans-serif;
+  --mono: 'SFMono-Regular', Consolas, 'Liberation Mono', monospace;
+  color: var(--text);
+  background: var(--bg);
+  font-family: var(--sans);
+  font-synthesis: none;
+  line-height: 1.5;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+h1,
+h2,
+p {
+  margin: 0;
+}
+
+h1,
+h2 {
+  color: var(--heading);
+  letter-spacing: 0;
+}
+
+h1 {
+  font-size: 28px;
+  line-height: 1.2;
+}
+
+h2 {
+  font-size: 18px;
+  line-height: 1.3;
+}
